@@ -1,0 +1,1767 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>經典德瑞 10 日旅遊手冊｜2027/04/23 出發</title>
+  <meta name="description" content="經典德瑞 10 日行程整理、航班報價、行前重點與打包清單（專為手機與放大字體優化，可離線閱讀）。">
+  <meta name="theme-color" content="#1E4D3B">
+  <meta name="robots" content="noindex, nofollow">
+  <style>
+    /* =========================================
+       溫潤阿爾卑斯護眼配色 & 絕對防跑版基礎設定
+       ========================================= */
+    :root {
+      --bg: #F7F4EE;
+      --surface: #FFFFFF;
+      --surface-soft: #F0ECE3;
+      --border: #DDD6C8;
+      --border-strong: #C5BCA8;
+
+      --primary: #1E4D3B;      /* 阿爾卑斯松木綠 (對比度 > 8.5:1) */
+      --primary-hover: #163B2D;
+      --primary-soft: #EAF2EE;
+      --primary-border: #B7CFC4;
+
+      --accent: #244C66;       /* 瑞士湖水藍 (對比度 > 8.5:1) */
+      --accent-soft: #EDF3F7;
+      --accent-border: #BDD0DE;
+
+      --text: #1C221F;         /* 墨黑 (對比度 > 13:1) */
+      --text-muted: #4A5550;   /* 次要文字 (對比度 > 7:1) */
+
+      --danger: #9E321D;       /* 重要警示深磚紅 */
+      --danger-soft: #FDF2EF;
+      --danger-border: #E8BCB2;
+
+      --warn: #7A4D09;         /* 貼心提醒暖深琥珀 */
+      --warn-soft: #FDF8EC;
+      --warn-border: #E6D2A2;
+
+      --radius: 16px;
+      --radius-sm: 12px;
+      --shadow: 0 2px 10px rgba(28, 34, 31, 0.06);
+      --font-scale: 1;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    /* 絕不寫死 16px，100% 尊重手機系統放大字體設定 */
+    html {
+      font-size: 100%;
+      -webkit-text-size-adjust: 100%;
+      text-size-adjust: 100%;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: "PingFang TC", "Noto Sans TC", "Hiragino Sans CNS", "Microsoft JhengHei", -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: calc(1rem * var(--font-scale));
+      line-height: 1.75;
+      letter-spacing: 0.02em;
+      overflow-x: clip;
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+
+    /* 所有文字容器允許在任意位置折行，杜絕長英文撐爆卡片 */
+    h1, h2, h3, h4, p, li, a, button, span, summary, label, strong, div {
+      overflow-wrap: anywhere;
+      word-break: break-word;
+      min-width: 0;
+    }
+
+    img, svg {
+      max-width: 100%;
+      height: auto;
+    }
+
+    a {
+      color: var(--primary);
+      text-underline-offset: 0.2em;
+    }
+
+    a:focus-visible,
+    button:focus-visible,
+    summary:focus-visible,
+    input:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    /* 主容器：全站單欄流式排版 */
+    .container {
+      width: 100%;
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 1rem 0.9rem 3rem;
+    }
+
+    /* JS 專屬元件：停用 JS 時自動隱藏，避免無反應按鈕 */
+    .js-only {
+      display: none;
+    }
+    html.js-ready .js-only {
+      display: block;
+    }
+
+    /* =========================================
+       首頁總覽卡片 (Header)
+       ========================================= */
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      margin-bottom: 1.25rem;
+    }
+
+    .hero-banner {
+      background: var(--primary);
+      color: #FFFFFF;
+      padding: 1.25rem 1.15rem 1.1rem;
+      position: relative;
+    }
+
+    .hero-code {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 10px;
+      padding: 0.25rem 0.65rem;
+      font-size: 0.85em;
+      font-weight: 600;
+      margin-bottom: 0.65rem;
+      line-height: 1.4;
+    }
+
+    .hero-title {
+      margin: 0 0 0.45rem;
+      font-size: 1.55em;
+      line-height: 1.35;
+      font-weight: 800;
+      color: #FFFFFF;
+    }
+
+    .hero-sub {
+      margin: 0;
+      font-size: 1em;
+      line-height: 1.55;
+      color: #EEF5F1;
+      font-weight: 500;
+    }
+
+    .hero-mountain {
+      display: block;
+      width: 100%;
+      height: 36px;
+      background: var(--primary);
+    }
+
+    .hero-body {
+      padding: 1.1rem 1.15rem 1.25rem;
+    }
+
+    .section-mini-label {
+      margin: 0 0 0.55rem;
+      font-size: 0.9em;
+      font-weight: 700;
+      color: var(--text-muted);
+    }
+
+    /* 亮點標籤雲：彈性換行 */
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin: 0 0 1.15rem;
+      padding: 0;
+      list-style: none;
+    }
+
+    .tag-list li {
+      background: var(--primary-soft);
+      color: var(--primary);
+      border: 1px solid var(--primary-border);
+      border-radius: 10px;
+      padding: 0.25rem 0.7rem;
+      font-size: 0.9em;
+      font-weight: 700;
+      line-height: 1.4;
+    }
+
+    /* 字體切換列（僅 JS 啟用時顯示） */
+    .font-control {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 0.85rem;
+      margin-bottom: 1.15rem;
+    }
+
+    .font-control-hint {
+      margin: 0.45rem 0 0;
+      font-size: 0.85em;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    .font-btn-group {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 4.5rem), 1fr));
+      gap: 0.5rem;
+    }
+
+    .font-btn {
+      appearance: none;
+      -webkit-appearance: none;
+      border: 2px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--text);
+      border-radius: 10px;
+      min-height: 48px;
+      padding: 0.45rem 0.5rem;
+      font-family: inherit;
+      font-size: 0.95em;
+      font-weight: 700;
+      line-height: 1.3;
+      cursor: pointer;
+      text-align: center;
+      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .font-btn:hover {
+      border-color: var(--primary);
+    }
+
+    .font-btn[aria-pressed="true"] {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #FFFFFF;
+    }
+
+    /* 頂部 2x2 自動降單欄大按鈕快速跳轉 */
+    .nav-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 7.8rem), 1fr));
+      gap: 0.6rem;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .nav-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      min-height: 54px;
+      padding: 0.65rem 0.75rem;
+      border-radius: var(--radius-sm);
+      background: var(--accent-soft);
+      border: 1.5px solid var(--accent-border);
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 1em;
+      font-weight: 800;
+      line-height: 1.35;
+      text-align: center;
+      flex-wrap: wrap;
+    }
+
+    .nav-btn:hover {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #FFFFFF;
+    }
+
+    .nav-btn .ico {
+      flex-shrink: 0;
+    }
+
+    /* =========================================
+       共用區塊與卡片樣式
+       ========================================= */
+    .section {
+      margin-bottom: 1.5rem;
+      scroll-margin-top: 0.75rem;
+    }
+
+    .section-header {
+      margin: 0 0 0.85rem;
+      padding: 0 0.15rem 0.45rem;
+      border-bottom: 3px solid var(--primary);
+      display: flex;
+      align-items: flex-start;
+      gap: 0.5rem;
+    }
+
+    .section-title {
+      margin: 0;
+      font-size: 1.35em;
+      font-weight: 800;
+      line-height: 1.4;
+      color: var(--primary);
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 1.1rem 1.05rem;
+      margin-bottom: 0.9rem;
+    }
+
+    .card-title {
+      margin: 0 0 0.75rem;
+      font-size: 1.15em;
+      font-weight: 800;
+      line-height: 1.45;
+      color: var(--accent);
+      display: flex;
+      align-items: flex-start;
+      gap: 0.45rem;
+    }
+
+    .back-top-wrap {
+      text-align: center;
+      margin-top: 0.9rem;
+    }
+
+    .back-top {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 0.45rem 1.15rem;
+      border-radius: 14px;
+      background: var(--surface);
+      border: 1.5px solid var(--border-strong);
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.95em;
+      font-weight: 700;
+    }
+
+    .back-top:hover {
+      background: var(--surface-soft);
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    /* =========================================
+       提醒盒（高對比左側實線）
+       ========================================= */
+    .callout {
+      border-radius: var(--radius-sm);
+      padding: 0.85rem 0.95rem;
+      margin: 0.85rem 0 0;
+      border: 1px solid transparent;
+      line-height: 1.65;
+    }
+
+    .callout-danger {
+      background: var(--danger-soft);
+      border-color: var(--danger-border);
+      border-left: 5px solid var(--danger);
+      color: var(--text);
+    }
+
+    .callout-danger .callout-label {
+      color: var(--danger);
+    }
+
+    .callout-warn {
+      background: var(--warn-soft);
+      border-color: var(--warn-border);
+      border-left: 5px solid var(--warn);
+      color: var(--text);
+    }
+
+    .callout-warn .callout-label {
+      color: var(--warn);
+    }
+
+    .callout-label {
+      display: block;
+      font-weight: 800;
+      margin-bottom: 0.25rem;
+      font-size: 1em;
+    }
+
+    .callout p, .callout ul {
+      margin: 0.2rem 0 0;
+    }
+
+    .callout ul {
+      padding-left: 1.25rem;
+    }
+
+    .callout li {
+      margin-bottom: 0.3rem;
+    }
+
+    /* =========================================
+       區塊 1：航班與費用（垂直堆疊鍵值卡，禁用 table）
+       ========================================= */
+    .flight-box {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 0.85rem 0.95rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .flight-box:last-of-type {
+      margin-bottom: 0;
+    }
+
+    .flight-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.45rem;
+      margin-bottom: 0.45rem;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 0.15rem 0.6rem;
+      border-radius: 8px;
+      font-size: 0.85em;
+      font-weight: 800;
+      line-height: 1.4;
+    }
+
+    .badge-primary {
+      background: var(--primary);
+      color: #FFFFFF;
+    }
+
+    .badge-accent {
+      background: var(--accent);
+      color: #FFFFFF;
+    }
+
+    .badge-danger {
+      background: var(--danger);
+      color: #FFFFFF;
+    }
+
+    .badge-warn {
+      background: var(--warn);
+      color: #FFFFFF;
+    }
+
+    .flight-route {
+      font-size: 1.05em;
+      font-weight: 800;
+      color: var(--text);
+      margin: 0.2rem 0;
+    }
+
+    .flight-meta {
+      margin: 0.25rem 0 0;
+      font-size: 0.95em;
+      color: var(--text-muted);
+    }
+
+    .kv-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .kv-item {
+      padding: 0.65rem 0;
+      border-bottom: 1px dashed var(--border-strong);
+      display: flex;
+      flex-direction: column;
+      gap: 0.15rem;
+    }
+
+    .kv-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .kv-label {
+      font-size: 0.92em;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .kv-value {
+      font-size: 1.08em;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .kv-value.price-final {
+      font-size: 1.35em;
+      color: var(--primary);
+    }
+
+    .kv-value.discount {
+      color: var(--danger);
+    }
+
+    .note-text {
+      margin: 0.7rem 0 0;
+      font-size: 0.92em;
+      color: var(--text-muted);
+      line-height: 1.65;
+    }
+
+    /* =========================================
+       區塊 2：6 大行前重點
+       ========================================= */
+    .highlight-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 5px solid var(--primary);
+      border-radius: var(--radius-sm);
+      box-shadow: var(--shadow);
+      padding: 0.95rem 1rem;
+      margin-bottom: 0.85rem;
+    }
+
+    .highlight-card.is-danger {
+      border-left-color: var(--danger);
+      background: var(--danger-soft);
+      border-color: var(--danger-border);
+      border-left-width: 5px;
+    }
+
+    .highlight-card.is-warn {
+      border-left-color: var(--warn);
+      background: var(--warn-soft);
+      border-color: var(--warn-border);
+      border-left-width: 5px;
+    }
+
+    .highlight-title {
+      margin: 0 0 0.45rem;
+      font-size: 1.1em;
+      font-weight: 800;
+      line-height: 1.45;
+      color: var(--text);
+    }
+
+    .highlight-card.is-danger .highlight-title {
+      color: var(--danger);
+    }
+
+    .highlight-card.is-warn .highlight-title {
+      color: var(--warn);
+    }
+
+    .highlight-body {
+      margin: 0;
+      font-size: 0.98em;
+      line-height: 1.7;
+    }
+
+    .highlight-list {
+      margin: 0.3rem 0 0;
+      padding-left: 1.25rem;
+    }
+
+    .highlight-list li {
+      margin-bottom: 0.35rem;
+    }
+
+    .highlight-list li:last-child {
+      margin-bottom: 0;
+    }
+
+    /* =========================================
+       區塊 3：10 天行程快速總覽 & 可摺疊卡片
+       ========================================= */
+    .quick-days {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .quick-days li {
+      margin-bottom: 0.45rem;
+    }
+
+    .quick-days li:last-child {
+      margin-bottom: 0;
+    }
+
+    .quick-day-link {
+      display: flex;
+      flex-direction: column;
+      gap: 0.1rem;
+      padding: 0.55rem 0.75rem;
+      min-height: 48px;
+      border-radius: 10px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      text-decoration: none;
+      color: var(--text);
+      line-height: 1.45;
+    }
+
+    .quick-day-link:hover {
+      background: var(--primary-soft);
+      border-color: var(--primary-border);
+      color: var(--primary);
+    }
+
+    .quick-day-top {
+      font-weight: 800;
+      color: var(--primary);
+      font-size: 0.95em;
+    }
+
+    .quick-day-route {
+      font-size: 0.95em;
+      color: var(--text);
+    }
+
+    .collapse-toolbar {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 8rem), 1fr));
+      gap: 0.55rem;
+      margin-bottom: 0.9rem;
+    }
+
+    .tool-btn {
+      appearance: none;
+      -webkit-appearance: none;
+      min-height: 48px;
+      padding: 0.5rem 0.75rem;
+      border-radius: 10px;
+      border: 1.5px solid var(--primary);
+      background: var(--surface);
+      color: var(--primary);
+      font-family: inherit;
+      font-size: 0.95em;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .tool-btn:hover {
+      background: var(--primary);
+      color: #FFFFFF;
+    }
+
+    .tool-btn-muted {
+      border-color: var(--border-strong);
+      color: var(--text);
+    }
+
+    .tool-btn-muted:hover {
+      background: var(--surface-soft);
+      color: var(--text);
+    }
+
+    /* 原生 <details> 每日行程卡 */
+    .day-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      margin-bottom: 1rem;
+      overflow: hidden;
+      scroll-margin-top: 0.75rem;
+    }
+
+    .day-summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 0.95rem 1.05rem;
+      background: var(--primary-soft);
+      border-bottom: 1px solid var(--primary-border);
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+      min-height: 54px;
+    }
+
+    .day-summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .day-summary-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+
+    .day-badge {
+      display: inline-block;
+      background: var(--primary);
+      color: #FFFFFF;
+      border-radius: 8px;
+      padding: 0.15rem 0.65rem;
+      font-size: 0.92em;
+      font-weight: 800;
+      line-height: 1.4;
+    }
+
+    .day-country {
+      font-size: 0.88em;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--surface);
+      border: 1px solid var(--accent-border);
+      border-radius: 8px;
+      padding: 0.1rem 0.6rem;
+      line-height: 1.4;
+    }
+
+    .day-heading {
+      font-size: 1.12em;
+      font-weight: 800;
+      color: var(--text);
+      line-height: 1.45;
+      margin-top: 0.15rem;
+    }
+
+    .day-toggle-hint {
+      font-size: 0.84em;
+      font-weight: 700;
+      color: var(--primary);
+      margin-top: 0.15rem;
+    }
+
+    .day-card:not([open]) .day-summary {
+      border-bottom: none;
+    }
+
+    .day-card[open] .day-toggle-hint::before {
+      content: "▲ 點一下可收合";
+    }
+    .day-card:not([open]) .day-toggle-hint::before {
+      content: "▼ 點一下展開詳情";
+    }
+
+    .day-body {
+      padding: 1rem 1.05rem 1.1rem;
+    }
+
+    .day-route-box {
+      background: var(--surface-soft);
+      border-radius: 10px;
+      padding: 0.65rem 0.8rem;
+      margin-bottom: 0.85rem;
+      font-size: 0.95em;
+      line-height: 1.6;
+      border: 1px solid var(--border);
+    }
+
+    .day-route-box strong {
+      color: var(--primary);
+    }
+
+    .day-subhead {
+      margin: 0.85rem 0 0.4rem;
+      font-size: 0.96em;
+      font-weight: 800;
+      color: var(--accent);
+    }
+
+    .day-spots {
+      margin: 0;
+      padding-left: 1.25rem;
+    }
+
+    .day-spots li {
+      margin-bottom: 0.45rem;
+      line-height: 1.7;
+    }
+
+    .day-info-group {
+      margin-top: 0.85rem;
+      padding-top: 0.75rem;
+      border-top: 1px dashed var(--border-strong);
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+    }
+
+    .day-info-row {
+      display: flex;
+      flex-direction: column;
+      gap: 0.12rem;
+    }
+
+    .day-info-label {
+      font-size: 0.88em;
+      font-weight: 800;
+      color: var(--text-muted);
+    }
+
+    .day-info-text {
+      font-size: 0.98em;
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .meal-self {
+      display: inline-block;
+      background: var(--danger-soft);
+      color: var(--danger);
+      border: 1px solid var(--danger-border);
+      border-radius: 6px;
+      padding: 0.05rem 0.45rem;
+      font-weight: 800;
+    }
+
+    /* =========================================
+       區塊 4：穿搭、幣別與打包清單
+       ========================================= */
+    .prep-subcard {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 0.85rem 0.95rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .prep-subcard:last-child {
+      margin-bottom: 0;
+    }
+
+    .prep-subcard h4 {
+      margin: 0 0 0.4rem;
+      font-size: 1.02em;
+      font-weight: 800;
+      color: var(--primary);
+    }
+
+    .prep-subcard p, .prep-subcard ul {
+      margin: 0;
+      font-size: 0.96em;
+      line-height: 1.65;
+    }
+
+    .prep-subcard ul {
+      padding-left: 1.25rem;
+    }
+
+    .prep-subcard li {
+      margin-bottom: 0.28rem;
+    }
+
+    .progress-box {
+      background: var(--primary-soft);
+      border: 1px solid var(--primary-border);
+      border-radius: var(--radius-sm);
+      padding: 0.8rem 0.95rem;
+      margin-bottom: 0.95rem;
+    }
+
+    .progress-text {
+      margin: 0 0 0.45rem;
+      font-weight: 800;
+      color: var(--primary);
+      font-size: 0.98em;
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 14px;
+      background: #FFFFFF;
+      border: 1px solid var(--primary-border);
+      border-radius: 999px;
+      overflow: hidden;
+      margin-bottom: 0.65rem;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--primary);
+      transition: width 0.2s ease;
+    }
+
+    .checklist-group-title {
+      margin: 1rem 0 0.45rem;
+      font-size: 1.04em;
+      font-weight: 800;
+      color: var(--accent);
+      padding-bottom: 0.25rem;
+      border-bottom: 2px solid var(--accent-border);
+    }
+
+    .checklist-group-title.is-special {
+      color: var(--danger);
+      border-bottom-color: var(--danger-border);
+    }
+
+    .checklist {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .checklist li {
+      margin-bottom: 0.4rem;
+    }
+
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.7rem;
+      padding: 0.6rem 0.7rem;
+      min-height: 48px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      cursor: pointer;
+      line-height: 1.55;
+    }
+
+    .check-item:hover {
+      background: var(--surface-soft);
+    }
+
+    .check-item input[type="checkbox"] {
+      width: 26px;
+      height: 26px;
+      min-width: 26px;
+      margin: 0.1rem 0 0;
+      flex-shrink: 0;
+      accent-color: var(--primary);
+      cursor: pointer;
+    }
+
+    .check-item input[type="checkbox"]:checked + span {
+      color: var(--text-muted);
+      text-decoration: line-through;
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 2rem;
+      padding: 1rem 0.5rem;
+      border-top: 1px solid var(--border);
+      color: var(--text-muted);
+      font-size: 0.88em;
+      line-height: 1.6;
+    }
+
+    /* =========================================
+       列印樣式（方便日後印紙本帶著走）
+       ========================================= */
+    @media print {
+      body {
+        background: #FFFFFF;
+        color: #000000;
+        font-size: 11pt;
+      }
+      .container {
+        max-width: 100%;
+        padding: 0;
+      }
+      .font-control,
+      .nav-grid,
+      .collapse-toolbar,
+      .back-top-wrap,
+      .progress-box,
+      .day-toggle-hint {
+        display: none !important;
+      }
+      .hero, .card, .day-card, .highlight-card {
+        box-shadow: none;
+        border-color: #999999;
+        break-inside: avoid;
+      }
+      .day-card {
+        break-inside: auto;
+      }
+      .hero-banner {
+        background: #FFFFFF;
+        color: #000000;
+        border-bottom: 2px solid #1E4D3B;
+      }
+      .hero-title, .hero-sub, .hero-code {
+        color: #000000;
+        border-color: #666666;
+      }
+      .hero-mountain {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container" id="top">
+
+    <!-- ==================== 首頁總覽卡片 ==================== -->
+    <header class="hero">
+      <div class="hero-banner">
+        <div class="hero-code">產品代碼：27EU423BRA-T</div>
+        <h1 class="hero-title">經典德瑞 10 日旅遊手冊</h1>
+        <p class="hero-sub">2027/04/23 (五) ～ 05/02 (日)<br>長榮航空直飛慕尼黑</p>
+      </div>
+      <!-- 輕量 inline SVG 阿爾卑斯山脈剪影 -->
+      <svg class="hero-mountain" viewBox="0 0 600 40" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,40 L70,18 L125,30 L215,8 L295,28 L385,12 L465,26 L535,14 L600,32 L600,40 Z" fill="#2A614B"/>
+        <path d="M0,40 L95,25 L165,34 L260,16 L345,33 L430,20 L515,32 L600,22 L600,40 Z" fill="#FFFFFF"/>
+      </svg>
+
+      <div class="hero-body">
+        <p class="section-mini-label">本團 7 大必玩亮點</p>
+        <ul class="tag-list">
+          <li>少女峰</li>
+          <li>馬特宏峰</li>
+          <li>冰河列車</li>
+          <li>黃金快線列車</li>
+          <li>霍亨索倫堡</li>
+          <li>花之島（鬱金香季）</li>
+          <li>國王湖遊船</li>
+        </ul>
+
+        <!-- 字體大小微調（僅 JS 啟用時顯示） -->
+        <div class="font-control js-only" role="region" aria-label="字體大小調整">
+          <p class="section-mini-label">文字太小嗎？可以再點按放大：</p>
+          <div class="font-btn-group">
+            <button type="button" class="font-btn" data-scale="1" aria-pressed="true">手機預設</button>
+            <button type="button" class="font-btn" data-scale="1.18" aria-pressed="false">再放大</button>
+            <button type="button" class="font-btn" data-scale="1.35" aria-pressed="false">超大字</button>
+          </div>
+          <p class="font-control-hint">已自動配合您手機的系統字體大小，文字會自動換行不會跑版。</p>
+        </div>
+
+        <!-- 頂部快速跳轉 2×2 大按鈕（超寬字體時自動降為單欄） -->
+        <p class="section-mini-label">快速跳轉目錄</p>
+        <nav aria-label="手冊目錄">
+          <ul class="nav-grid">
+            <li><a class="nav-btn" href="#overview"><span class="ico" aria-hidden="true">✈️</span><span>航班與費用</span></a></li>
+            <li><a class="nav-btn" href="#highlights"><span class="ico" aria-hidden="true">⚠️</span><span>行前必看重點</span></a></li>
+            <li><a class="nav-btn" href="#itinerary"><span class="ico" aria-hidden="true">🗓️</span><span>10 天每日行程</span></a></li>
+            <li><a class="nav-btn" href="#prep"><span class="ico" aria-hidden="true">🎒</span><span>穿搭・幣別・打包</span></a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- ==================== 區塊 1：航班與費用 ==================== -->
+    <section class="section" id="overview" aria-labelledby="title-overview">
+      <div class="section-header">
+        <h2 class="section-title" id="title-overview">✈️ 航班與費用摘要</h2>
+      </div>
+
+      <article class="card">
+        <h3 class="card-title">長榮航空參考航班（直飛慕尼黑）</h3>
+
+        <div class="flight-box">
+          <div class="flight-head">
+            <span class="badge badge-primary">去程</span>
+            <span class="badge badge-accent">BR071</span>
+          </div>
+          <p class="flight-route">2027/04/23 (五) 23:25 桃園機場<br>↓<br>2027/04/24 (六) 07:35 慕尼黑機場</p>
+          <p class="flight-meta">飛行時間：約 14 小時 10 分鐘</p>
+        </div>
+
+        <div class="flight-box">
+          <div class="flight-head">
+            <span class="badge badge-primary">回程</span>
+            <span class="badge badge-accent">BR072</span>
+          </div>
+          <p class="flight-route">2027/05/01 (六) 12:00 慕尼黑機場<br>↓<br>2027/05/02 (日) 06:35 桃園機場</p>
+          <p class="flight-meta">飛行時間：約 12 小時 35 分鐘</p>
+        </div>
+
+        <p class="note-text">備註：如需指定機上座位，開票後需自行付費選位。</p>
+      </article>
+
+      <article class="card">
+        <h3 class="card-title">團費與早鳥優惠試算</h3>
+
+        <ul class="kv-list">
+          <li class="kv-item">
+            <span class="kv-label">原報價（兩人一室 / 每人）</span>
+            <span class="kv-value">NT$ 144,900</span>
+          </li>
+          <li class="kv-item">
+            <span class="kv-label">早鳥優惠價（2026/11/30 前付訂 4 月出發，折 NT$ 3,000）</span>
+            <span class="kv-value price-final">NT$ 141,900 / 人</span>
+          </li>
+          <li class="kv-item">
+            <span class="kv-label">訂金（報名應立即付款）</span>
+            <span class="kv-value">NT$ 30,000 / 人</span>
+          </li>
+          <li class="kv-item">
+            <span class="kv-label">售價包含</span>
+            <span class="kv-value">機場稅及燃油附加費</span>
+          </li>
+        </ul>
+
+        <div class="callout callout-danger">
+          <span class="callout-label">⚠️ 費用不含與單人房提醒</span>
+          <ul>
+            <li><strong>不含領隊、導遊、司機小費</strong>（請於出發前向業務確認小費金額並備好外幣現金）。</li>
+            <li>報價以<strong>兩人一室</strong>計算；若全程指定單人房（單人床房型），或 2026/10/1 起下單付訂但無法完成配房者，需加價 <strong>NT$ 30,000</strong>。</li>
+            <li>如需三人房型，請另外洽詢業務人員。</li>
+          </ul>
+        </div>
+
+        <p class="note-text">年齡定義（以回程當日計算）：【大人】滿 12 歲以上；【小孩】滿 2 歲–未滿 12 歲；【嬰兒】未滿 2 歲。優惠價限全程參團，特惠團、湊票、外站參團、嬰兒不適用，且不得與其他優惠併用。</p>
+      </article>
+
+      <div class="back-top-wrap">
+        <a class="back-top" href="#top">↑ 回到頂部目錄</a>
+      </div>
+    </section>
+
+    <!-- ==================== 區塊 2：行前必看 6 大重點 ==================== -->
+    <section class="section" id="highlights" aria-labelledby="title-highlights">
+      <div class="section-header">
+        <h2 class="section-title" id="title-highlights">⚠️ 爸媽必看 6 大行前重點</h2>
+      </div>
+
+      <article class="highlight-card is-danger">
+        <h3 class="highlight-title">1. 🎒 第 3 天進策馬特：務必準備「1 日過夜小包」</h3>
+        <p class="highlight-body">策馬特是瑞士著名的<strong>無煙山城</strong>，禁止一般汽車進入，只能搭乘火車進出。大行李搬運不便，請提前用輕便提袋或後背包分裝好 <strong>1 晚換洗衣物、盥洗用品與隨身藥品</strong>。</p>
+      </article>
+
+      <article class="highlight-card is-danger">
+        <h3 class="highlight-title">2. 🏔️ 連續兩天上 3,000 公尺以上高山（Day 4 &amp; Day 5）</h3>
+        <ul class="highlight-list">
+          <li><strong>第 4 天馬特宏峰觀景台</strong>：海拔 <strong>3,130 公尺</strong></li>
+          <li><strong>第 5 天少女峰車站與觀景台</strong>：海拔 <strong>3,454 公尺</strong>／<strong>3,571 公尺</strong></li>
+          <li>高山氣溫偏低且雪地反光強，請備妥保暖外套、帽子、手套、防滑好走的鞋與<strong>太陽眼鏡</strong>；上下樓梯放慢腳步、多喝溫水，預防高山不適。</li>
+        </ul>
+      </article>
+
+      <article class="highlight-card is-danger">
+        <h3 class="highlight-title">3. 🍽️ 有 2 餐晚餐自理＋1 餐可能發餐費</h3>
+        <ul class="highlight-list">
+          <li><strong>第 5 天晚餐（盧森）</strong>：自理（方便搭車）</li>
+          <li><strong>第 7 天晚餐（慕尼黑）</strong>：自理（方便遊玩）</li>
+          <li><strong>第 4 天午餐（馬特宏峰）</strong>：景觀餐廳風味餐，<strong>或發餐費 25 瑞朗</strong></li>
+          <li>建議隨身準備少量瑞朗與歐元現金，以及開通海外刷卡的信用卡。</li>
+        </ul>
+      </article>
+
+      <article class="highlight-card is-warn">
+        <h3 class="highlight-title">4. 🚿 歐洲飯店 3 大住宿眉角（特別留意熱水！）</h3>
+        <ul class="highlight-list">
+          <li><strong>鍋爐式熱水</strong>：部分飯店採鍋爐加熱，若同時段太多人洗澡容易熱水不足。洗澡前請先試水溫，若水不熱請稍候 <strong>30～60 分鐘</strong>待重新加熱，千萬別勉強沖冷水著涼。</li>
+          <li><strong>多數無冷氣、僅設暖氣</strong>：因歐洲環保法規及氣候涼爽，山區與多數飯店房間不設冷氣空調。</li>
+          <li><strong>床型與房型</strong>：德國部分飯店為「德式雙人床」（兩張床墊放在同一床框內，無法分開）。實際入住房型依當日安排，可能有斜屋頂、邊間或無障礙房等差異；若有三人加床需求，視飯店空間安排行軍床或沙發床（非所有飯店皆可加床）。</li>
+        </ul>
+      </article>
+
+      <article class="highlight-card is-warn">
+        <h3 class="highlight-title">5. 🚂 拉車距離＆景觀列車／遊船替代規則</h3>
+        <ul class="highlight-list">
+          <li><strong>長程拉車日</strong>：第 2 天（約 292 km）、<strong>第 7 天（約 379 km，全程最長）</strong>、第 8 天（國王湖來回約 318 km），建議帶頸枕休息。</li>
+          <li><strong>冰河列車額滿替代</strong>：若全車預約額滿，改搭相同景觀路線之瑞士國鐵列車，並<strong>退費 NT$ 1,000</strong>。</li>
+          <li><strong>策馬特四星飯店替代</strong>：若四星飯店客滿，改住三星小木屋風格旅館（設備較簡單），並<strong>退費 NT$ 1,000 / 人</strong>。</li>
+          <li><strong>遊船氣候風險</strong>：蒂蒂湖遊船與國王湖遊船均視當日天候決定是否開船（國王湖若停駛將安排替代景點或退還船票）。</li>
+        </ul>
+      </article>
+
+      <article class="highlight-card is-warn">
+        <h3 class="highlight-title">6. 🧳 託運行李限額＆歐洲週日多數休市</h3>
+        <ul class="highlight-list">
+          <li>遊覽車大巴行李廂空間有限，建議<strong>每人至多攜帶 1 件託運行李</strong>（隨身軟包可放座位下或上方置物架）。</li>
+          <li>歐洲商家逢國定假日及<strong>週日大多不營業</strong>。本團<strong>第 3 天（4/25）是週日</strong>，當日造訪蘇黎世與策馬特，想買的東西可留在平日城市採購。</li>
+        </ul>
+      </article>
+
+      <div class="back-top-wrap">
+        <a class="back-top" href="#top">↑ 回到頂部目錄</a>
+      </div>
+    </section>
+
+    <!-- ==================== 區塊 3：10 天每日行程 ==================== -->
+    <section class="section" id="itinerary" aria-labelledby="title-itinerary">
+      <div class="section-header">
+        <h2 class="section-title" id="title-itinerary">🗓️ 10 天每日詳細行程</h2>
+      </div>
+
+      <article class="card">
+        <h3 class="card-title">10 天行程快速總覽（點一下直接跳到當天）</h3>
+        <ul class="quick-days">
+          <li><a class="quick-day-link" href="#day1"><span class="quick-day-top">第 1 天｜4/23 (五)</span><span class="quick-day-route">桃園機場 ✈ 慕尼黑（夜飛）</span></a></li>
+          <li><a class="quick-day-link" href="#day2"><span class="quick-day-top">第 2 天｜4/24 (六)</span><span class="quick-day-route">慕尼黑 → 林島 → 花之島梅瑙島 → 蘇黎世</span></a></li>
+          <li><a class="quick-day-link" href="#day3"><span class="quick-day-top">第 3 天｜4/25 (日)</span><span class="quick-day-route">蘇黎世 → 冰河列車 → 策馬特（備過夜包）</span></a></li>
+          <li><a class="quick-day-link" href="#day4"><span class="quick-day-top">第 4 天｜4/26 (一)</span><span class="quick-day-route">馬特宏峰 3,130m → 洛書堡列車 → 少女峰區</span></a></li>
+          <li><a class="quick-day-link" href="#day5"><span class="quick-day-top">第 5 天｜4/27 (二)</span><span class="quick-day-route">少女峰 3,571m → 黃金快線 → 盧森（晚自理）</span></a></li>
+          <li><a class="quick-day-link" href="#day6"><span class="quick-day-top">第 6 天｜4/28 (三)</span><span class="quick-day-route">盧森舊城・卡貝爾橋 → 蒂蒂湖 → 黑森林小鎮</span></a></li>
+          <li><a class="quick-day-link" href="#day7"><span class="quick-day-top">第 7 天｜4/29 (四)</span><span class="quick-day-route">霍亨索倫城堡 → 慕尼黑（拉車最長・晚自理）</span></a></li>
+          <li><a class="quick-day-link" href="#day8"><span class="quick-day-top">第 8 天｜4/30 (五)</span><span class="quick-day-route">慕尼黑 ↔ 國王湖電動遊船（連住免收行李）</span></a></li>
+          <li><a class="quick-day-link" href="#day9"><span class="quick-day-top">第 9 天｜5/01 (六)</span><span class="quick-day-route">慕尼黑機場 ✈ 桃園（午班機返台）</span></a></li>
+          <li><a class="quick-day-link" href="#day10"><span class="quick-day-top">第 10 天｜5/02 (日)</span><span class="quick-day-route">06:35 平安返抵桃園機場</span></a></li>
+        </ul>
+      </article>
+
+      <!-- 全部展開/收合工具列（僅 JS 啟用時顯示） -->
+      <div class="js-only">
+        <div class="collapse-toolbar">
+          <button type="button" class="tool-btn" id="btn-expand-all">全部展開</button>
+          <button type="button" class="tool-btn tool-btn-muted" id="btn-collapse-all">全部收合</button>
+        </div>
+      </div>
+
+      <!-- Day 1 -->
+      <details class="day-card" id="day1" open>
+        <summary class="day-summary">
+          <div class="day-summary-row">
+            <span class="day-badge">第 1 天｜4/23 (五)</span>
+            <span class="day-country">台灣 → 德國</span>
+          </div>
+          <div class="day-heading">桃園國際機場 ✈ 慕尼黑</div>
+          <span class="day-toggle-hint" aria-hidden="true"></span>
+        </summary>
+        <div class="day-body">
+          <div class="day-route-box"><strong>今日路線：</strong>桃園機場 23:25 搭乘長榮 BR071 直飛德國慕尼黑（飛行約 14 小時 10 分鐘）</div>
+          <h4 class="day-subhead">行程說明</h4>
+          <ul class="day-spots">
+            <li>晚間集合於桃園機場辦理登機手續，搭乘夜班機前往慕尼黑，在機上好好休息調時差。</li>
+            <li>記得把個人常備藥、護照、行動電源、頸枕與保暖薄外套放在隨身包包裡。</li>
+          </ul>
+          <div class="day-info-group">
+            <div class="day-info-row">
+              <span class="day-info-label">餐食</span>
+              <span class="day-info-text">早餐：Ｘ ｜ 午餐：Ｘ ｜ 晚餐：機上</span>
+            </div>
+            <div class="day-info-row">
+              <span class="day-info-label">住宿</span>
+              <span class="day-info-text">機上</span>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <!-- Day 2 -->
+      <details class="day-card" id="day2" open>
+        <summary class="day-summary">
+          <div class="day-summary-row">
+            <span class="day-badge">第 2 天｜4/24 (六)</span>
+            <span class="day-country">德國 → 瑞士</span>
+          </div>
+          <div class="day-heading">林島・梅瑙島「花之島」鬱金香季</div>
+          <span class="day-toggle-hint" aria-hidden="true"></span>
+        </summary>
+        <div class="day-body">
+          <div class="day-route-box"><strong>今日路線：</strong>慕尼黑 – 212km – 林島 Lindau – 梅瑙島 Island Mainau – 80km – 蘇黎世 Zurich（車程總計約 292km）</div>
+          <h4 class="day-subhead">重點景點</h4>
+          <ul class="day-spots">
+            <li><strong>林島 Lindau（下車參觀）</strong>：位於波登湖東部的小島城市，經堤防與橋樑連通陸地。保有中古建築、鵝卵石鋪成的馬克希米連大街與湖邊遊艇港，充滿地中海風情。</li>
+            <li><strong>梅瑙島 Island Mainau（特別安排）</strong>：被譽為「花之島」，曾是瑞典王室與德國貴族的私人花園，1991 年才對外開放。<strong>4 月底正值鬱金香盛開季</strong>（3–5 月鬱金香、5–6 月蘭花、7–10 月玫瑰與繡球），還可欣賞 18 世紀巴洛克宮殿式城堡、聖瑪莉教堂、種有 1,200 種蘭花的棕櫚樹屋與超過 1,000 種蝴蝶的蝴蝶館。</li>
+          </ul>
+          <div class="callout callout-warn">
+            <span class="callout-label">💡 貼心提醒</span>
+            <p>剛下長途飛機拉車距離較長（約 292km），且德國部分飯店為「德式雙人床」（兩張床墊同一床框，無法分開）；今晚進入瑞士後，幣別改為<strong>瑞士法郎 (CHF)</strong>。</p>
+          </div>
+          <div class="day-info-group">
+            <div class="day-info-row">
+              <span class="day-info-label">餐食</span>
+              <span class="day-info-text">早餐：機上 ｜ 午餐：西式三道式 ｜ 晚餐：中式六菜一湯</span>
+            </div>
+            <div class="day-info-row">
+              <span class="day-info-label">住宿</span>
+              <span class="day-info-text">Radisson Hotel Zurich Airport 或 IntercityHotel Zürich Airport 或 Mercure Zurich City 或同級</span>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <!-- Day 3 -->
+      <details class="day-card" id="day3" open>
+        <summary class="day-summary">
+          <div class="day-summary-row">
+            <span class="day-badge">第 3 天｜4/25 (日)</span>
+            <span class="day-country">瑞士</span>
+          </div>
+          <div class="day-heading">蘇黎世・冰河列車・入住無煙城策馬特</div>
+          <span class="day-toggle-hint" aria-hidden="true"></span>
+        </summary>
+        <div class="day-body">
+          <div class="day-route-box"><strong>今日路線：</strong>蘇黎世 Zurich – 108km – 安德馬特 Andermatt +++ 冰河列車普通艙（或同路線瑞士國鐵）+++ 策馬特 Zermatt</div>
+          <h4 class="day-subhead">重點景點</h4>
+          <ul class="day-spots">
+            <li><strong>蘇黎世 Zurich（下車參觀）</strong>：被譽為湖上的花園城，漫步市區欣賞湖光山色、中世紀氣息舊市區與歷史悠久的教堂建築。</li>
+            <li><strong>冰河列車 Glacier Express 2nd Class（特別安排）</strong>：瑞士最受歡迎的景觀列車，沿途窗外宛如大銀幕，飽覽山谷、隘口、深谷橋樑、隧道與荒野小村。</li>
+            <li><strong>策馬特小鎮 Zermatt（四星飯店特別安排）</strong>：無煙環保山城，禁止汽車進入，僅能搭乘火車抵達，今晚入住小鎮上四星級飯店。</li>
+          </ul>
+          <div class="callout callout-danger">
+            <span class="callout-label">🎒 今日必做：準備「1 日過夜小包」</span>
+            <ul>
+              <li>策馬特禁止汽車進入、大行李搬運不便，請今晚改拎輕便過夜包入住。</li>
+              <li><strong>週日提醒</strong>：今天是週日，歐洲多數商家休市不營業。</li>
+              <li><strong>替代與退費</strong>：若冰河列車預約額滿，改搭同路線瑞士國鐵並退費 <strong>NT$ 1,000</strong>；若策馬特四星飯店客滿，改住三星小木屋風格旅館並退費 <strong>NT$ 1,000 / 人</strong>。</li>
+              <li>山區飯店多僅設暖氣、無空調設施。</li>
+            </ul>
+          </div>
+          <div class="day-info-group">
+            <div class="day-info-row">
+              <span class="day-info-label">餐食</span>
+              <span class="day-info-text">早餐：飯店自助式 ｜ 午餐：西式風味餐 ｜ 晚餐：西式風味餐</span>
+            </div>
+            <div class="day-info-row">
+              <span class="day-info-label">住宿</span>
+              <span class="day-info-text">Hotel Ambassador 或 Simi 或 Antares 或 Albana Real 或 Sonne 或同級</span>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <!-- Day 4 -->
+      <details class="day-card" id="day4" open>
+        <summary class="day-summary">
+          <div class="day-summary-row">
+            <span class="day-badge">第 4 天｜4/26 (一)</span>
+            <span class="day-country">瑞士</span>
+          </div>
+          <div class="day-heading">馬特宏峰 3,130m・洛書堡山岳列車</div>
+          <span class="day-toggle-hint" aria-hidden="true"></span>
+        </summary>
+        <div class="day-body">
+          <div class="day-route-box"><strong>今日路線：</strong>策馬特 Zermatt +++ 登山火車（眺望馬特宏峰）+++ 洛書堡隧道火車（國鐵）+++ 少女峰區小鎮</div>
+          <h4 class="day-subhead">重點景點</h4>
+          <ul class="day-spots">
+            <li><strong>策馬特自由活動</strong>：清晨空氣清淨無污染，錯落山間的木造房舍配上遠方傲然聳立的馬特宏峰，如詩如畫。</li>
+            <li><strong>馬特宏峰 Matterhorn（戈爾內格拉特登山火車 Gornergrat Bahn）</strong>：搭登山火車蜿蜒上行至標高 <strong>3,130 公尺</strong>的觀景台，近距離眺望寬廣冰川、高達 <strong>4,478 公尺</strong>的「山中之王」馬特宏峰，以及超過 40 座 4,000 公尺以上高山。</li>
+            <li><strong>洛書堡山岳路線 Lötschberg mountain line（特別安排）</strong>：搭乘瑞士國鐵前往茵特拉根方向，大幅縮短繞行阿爾卑斯山的行車時間，減少搭車山路不適。</li>
+          </ul>
+          <div class="callout callout-warn">
+            <span class="callout-label">🏔️ 高山與餐食提醒</span>
+            <p>觀景台海拔 3,130 公尺，請備妥保暖外套、帽子、手套與太陽眼鏡。午餐視安排享用景觀餐廳風味餐，<strong>或發餐費 25 瑞朗</strong>。今晚山區飯店同樣僅設暖氣、無空調。</p>
+          </div>
+          <div class="day-info-group">
+            <div class="day-info-row">
+              <span class="day-info-label">餐食</span>
+              <span class="day-info-text">早餐：飯店自助式 ｜ 午餐：景觀餐廳風味餐 <span class="meal-self">或發餐費 25 瑞朗</span> ｜ 晚餐：西式三道式</span>
+            </div>
+            <div class="day-info-row">
+              <span class="day-info-label">住宿</span>
+              <span class="day-info-text">The Hey 或 METROPOLE 或 Seiler au Lac 或 Seepark Hotel Thun 或 DELTAPARK VITALRESORT 或 Krebs 或同級</span>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <!-- Day 5 -->
+      <details class="day-card" id="day5" open>
+        <summary class="day-summary">
+          <div class="day-summary-row">
+            <span class="day-badge">第 5 天｜4/27 (二)</span>
+            <span class="day-country">瑞士</span>
+          </div>
+          <div class="day-heading">歐洲之巔少女峰 3,571m・黃金快線列車</div>
+          <span class="day-toggle-hint" aria-hidden="true"></span>
+        </summary>
+        <div class="day-body">
+          <div class="day-route-box"><strong>今日路線：</strong>茵特拉根 Interlaken – 少女峰（艾格峰快線纜車＋登山火車）+++ 黃金快線列車普通艙 Luzern-Interlaken Express +++ 盧森 Lucerne</div>
+          <h4 class="day-subhead">重點景點</h4>
+          <ul class="day-spots">
+            <li><strong>艾格峰快線纜車 Eiger Express（特別安排）</strong>：全長近 6.5 公里，44 個可容納 26 人的大型車廂。從 937 公尺格林德瓦站出發，只要 <strong>15 分鐘</strong>就能上升 1,391 公尺直達 2,328 公尺艾格峰冰川站，比全程搭火車大幅縮短 47 分鐘。</li>
+            <li><strong>少女峰 Jungfrau（特別安排）</strong>：搭登山齒輪火車穿過岩洞隧道，抵達歐洲最高火車站（海拔 <strong>3,454 公尺</strong>）。參觀冰河下鑿建的山頂冰宮，並搭電梯直上 <strong>3,571 公尺</strong>觀景台，飽覽艾格峰、施雷克峰等阿爾卑斯群峰。</li>
+            <li><strong>盧森-茵特拉根快線 Luzern-Interlaken Express</strong>：前身為黃金列車最知名路段，沿阿爾卑斯山群峰與湖岸行駛，窗外峽谷與湖泊美不勝收（搭乘路段及車站依團體安排為主）。</li>
+          </ul>
+          <div class="callout callout-danger">
+            <span class="callout-label">🏔️ 全程最高點＆晚餐自理提醒</span>
+            <p>今天登上全程最高海拔 <strong>3,571 公尺</strong>，防寒與墨鏡一定要戴齊，走路放慢呼吸平順。<strong>晚餐為自理（方便搭車）</strong>，建議在盧森車站或沿途先行簡單用餐或買好輕食。</p>
+          </div>
+          <div class="day-info-group">
+            <div class="day-info-row">
+              <span class="day-info-label">餐食</span>
+              <span class="day-info-text">早餐：飯店自助式 ｜ 午餐：少女峰山頂餐廳雞腿餐 ｜ 晚餐：<span class="meal-self">自理（方便搭車）</span></span>
+            </div>
+            <div class="day-info-row">
+              <span class="day-info-label">住宿</span>
+              <span class="day-info-text">GRAND EUROPE 或 RADISSON BLU 或 ASTORIA 或 MONOPOL 或同級</span>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <!-- Day 6 -->
+      <details class="day-card" id="day6" open>
+        <summary class="day-summary">
+          <div class="day-summary-row">
+            <span class="day-badge">第 6 天｜4/28 (三)</span>
+            <span class="day-country">瑞士 → 德國</span>
+          </div>
+          <div class="day-heading">盧森卡貝爾橋・黑森林蒂蒂湖遊船</div>
+          <span class="day-toggle-hint" aria-hidden="true"></span>
+        </summary>
+        <div class="day-body">
+          <div class="day-route-box"><strong>今日路線：</strong>盧森 Lucerne – 139km – 蒂蒂湖 Titisee – 黑森林小鎮</div>
+          <h4 class="day-subhead">重點景點</h4>
+          <ul class="day-spots">
+            <li><strong>盧森舊市區 Luzern Old Town（自由活動）</strong>：中世紀石板道、彩色壁畫建築、廣場噴泉，還有紀念品、鐘錶、服飾店與餐廳林立。</li>
+            <li><strong>卡貝爾橋 Kapellbrücke（下車參觀）</strong>：建於西元 1333 年，是歐洲最老的有頂木橋，全長約 200 公尺、含八角型塔樓；1993 年曾遭火災後修復，新舊痕跡依然可見。</li>
+            <li><strong>沈睡的石獅 Lion Monument（下車參觀）</strong>：從石崖中雕鑿而成，紀念瑞士傭兵，被馬克吐溫譽為「世界上最哀傷、最感人的石雕」。</li>
+            <li><strong>蒂蒂湖 Titisee ＆ 贈送遊船</strong>：海拔 850 公尺、德國境內水質達飲用標準的最大天然湖泊，安排贈送遊船暢遊湖光山色（依天候條件決定是否開船）。</li>
+            <li><strong>咕咕鐘工坊 Cuckoo Clock（入內參觀）</strong>：深入了解黑森林最著名的精密機械與純手工木雕工藝。</li>
+          </ul>
+          <div class="callout callout-warn">
+            <span class="callout-label">💶 跨國幣別提醒</span>
+            <p>今天下午離開瑞士進入德國，之後消費皆改用<strong>歐元 (EUR)</strong>。蒂蒂湖遊船視當日天候開船；今晚可品嘗道地黑森林蛋糕！</p>
+          </div>
+          <div class="day-info-group">
+            <div class="day-info-row">
+              <span class="day-info-label">餐食</span>
+              <span class="day-info-text">早餐：飯店自助式 ｜ 午餐：瑞士起司風味餐 ｜ 晚餐：湖區風味餐＋黑森林蛋糕</span>
+            </div>
+            <div class="day-info-row">
+              <span class="day-info-label">住宿</span>
+              <span class="day-info-text">Hofgut Sternen 或 Holiday Inn Villingen Schwenningen 或同級</span>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <!-- Day 7 -->
+      <details class="day-card" id="day7" open>
+        <summary class="day-summary">
+          <div class="day-summary-row">
+            <span class="day-badge">第 7 天｜4/29 (四)</span>
+            <span class="day-country">德國</span>
+          </div>
+          <div class="day-heading">霍亨索倫城堡・慕尼黑瑪麗恩廣場</div>
+          <span class="day-toggle-hint" aria-hidden="true"></span>
+        </summary>
+        <div class="day-body">
+          <div class="day-route-box"><strong>今日路線：</strong>黑森林小鎮 – 100km – 霍亨索倫城堡 Hohenzollern Castle – 279km – 慕尼黑 Munich（車程總計約 379km，全程最長）</div>
+          <h4 class="day-subhead">重點景點</h4>
+          <ul class="day-spots">
+            <li><strong>霍亨索倫城堡 Hohenzollern Castle（入內參觀）</strong>：矗立在施瓦本平原山頂，氣勢磅礴陽剛，現仍由德國末代皇帝威廉二世子孫擁有。參觀家譜樹之室、大廳、邊境伯爵之室、女王之室、新舊教堂，以及寶物館內鑲嵌 <strong>142 顆鑽石的普魯士王皇冠</strong>與腓特烈大王遺物。</li>
+            <li><strong>慕尼黑瑪麗恩廣場（下車參觀）</strong>：慕尼黑市中心起點，皇家啤酒屋、皇宮博物館、聖母教堂都在步行可達範圍。</li>
+          </ul>
+          <div class="callout callout-danger">
+            <span class="callout-label">🚌 最長拉車日＆晚餐自理</span>
+            <p>今天拉車約 <strong>379 公里</strong>，是全程最長的一天，記得把頸枕拿出來用。<strong>晚餐自理（方便遊玩）</strong>，可在瑪麗恩廣場周邊體驗德式豬腳或啤酒館料理！另外好消息：今晚起在慕尼黑<strong>連住 2 晚</strong>，不用搬大行李換飯店。</p>
+          </div>
+          <div class="day-info-group">
+            <div class="day-info-row">
+              <span class="day-info-label">餐食</span>
+              <span class="day-info-text">早餐：飯店自助式 ｜ 午餐：西式三道式 ｜ 晚餐：<span class="meal-self">自理（方便遊玩）</span></span>
+            </div>
+            <div class="day-info-row">
+              <span class="day-info-label">住宿</span>
+              <span class="day-info-text">MERCURE MUNICH SOUTH MESSE 或 Wyndham Garden Muenchen Messe 或 Leonardo 或 Holiday Inn 或同級（連住第 1 晚）</span>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <!-- Day 8 -->
+      <details class="day-card" id="day8" open>
+        <summary class="day-summary">
+          <div class="day-summary-row">
+            <span class="day-badge">第 8 天｜4/30 (五)</span>
+            <span class="day-country">德國</span>
+          </div>
+          <div class="day-heading">人間仙境國王湖遊船（紅蔥頭教堂）</div>
+          <span class="day-toggle-hint" aria-hidden="true"></span>
+        </summary>
+        <div class="day-body">
+          <div class="day-route-box"><strong>今日路線：</strong>慕尼黑 Munich – 159km – 國王湖 Königssee – 159km – 慕尼黑 Munich（來回約 318km）</div>
+          <h4 class="day-subhead">重點景點</h4>
+          <ul class="day-spots">
+            <li><strong>國王湖遊船 Königssee Cruise（特別安排）</strong>：位於德國東南方靠近奧地利邊境，被譽為最純淨美麗的湖泊。搭乘<strong>電動船</strong>靜靜航行在碧綠湖面，前往湖畔的<strong>聖巴爾特羅梅修道院（紅蔥頭屋頂教堂）</strong>，紅色屋頂倒映翠綠山巒與湖水，彷彿走進風景畫。</li>
+          </ul>
+          <div class="callout callout-warn">
+            <span class="callout-label">⛵ 遊船天候與回程整理提醒</span>
+            <p>湖面風大微涼，建議穿防風外套。若遊船因天候因素停駛，將視當日行程安排替代景點或退還船票費用。今晚續住慕尼黑飯店最後一晚，回飯店可先整理戰利品與託運行李。</p>
+          </div>
+          <div class="day-info-group">
+            <div class="day-info-row">
+              <span class="day-info-label">餐食</span>
+              <span class="day-info-text">早餐：飯店自助式 ｜ 午餐：國王湖鱒魚風味餐 ｜ 晚餐：中式六菜一湯</span>
+            </div>
+            <div class="day-info-row">
+              <span class="day-info-label">住宿</span>
+              <span class="day-info-text">續住前一晚慕尼黑飯店（連住第 2 晚）</span>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <!-- Day 9 -->
+      <details class="day-card" id="day9" open>
+        <summary class="day-summary">
+          <div class="day-summary-row">
+            <span class="day-badge">第 9 天｜5/01 (六)</span>
+            <span class="day-country">德國 → 台灣</span>
+          </div>
+          <div class="day-heading">慕尼黑機場 ✈ 台北桃園</div>
+          <span class="day-toggle-hint" aria-hidden="true"></span>
+        </summary>
+        <div class="day-body">
+          <div class="day-route-box"><strong>今日路線：</strong>慕尼黑飯店 → 慕尼黑機場 12:00 搭乘長榮 BR072 直飛返台（飛行約 12 小時 35 分鐘）</div>
+          <h4 class="day-subhead">行前退房檢查</h4>
+          <ul class="day-spots">
+            <li>出門前再次檢查：護照正本、退稅單與發票、充電器／轉接頭、隨身處方藥、保險箱物品。</li>
+            <li>記得液體超過 100ml 要放託運行李，行動電源與鋰電池務必隨身手提。</li>
+          </ul>
+          <div class="day-info-group">
+            <div class="day-info-row">
+              <span class="day-info-label">餐食</span>
+              <span class="day-info-text">早餐：飯店早餐 ｜ 午餐：機上 ｜ 晚餐：機上</span>
+            </div>
+            <div class="day-info-row">
+              <span class="day-info-label">住宿</span>
+              <span class="day-info-text">機上</span>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <!-- Day 10 -->
+      <details class="day-card" id="day10" open>
+        <summary class="day-summary">
+          <div class="day-summary-row">
+            <span class="day-badge">第 10 天｜5/02 (日)</span>
+            <span class="day-country">台灣</span>
+          </div>
+          <div class="day-heading">06:35 抵達桃園國際機場，平安回家！</div>
+          <span class="day-toggle-hint" aria-hidden="true"></span>
+        </summary>
+        <div class="day-body">
+          <p style="margin:0;">清晨抵達桃園國際機場，結束精彩的 10 天德瑞阿爾卑斯之旅，祝福爸爸媽媽旅途愉快、滿載美好回憶！</p>
+          <div class="day-info-group">
+            <div class="day-info-row">
+              <span class="day-info-label">餐食</span>
+              <span class="day-info-text">早餐：機上</span>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <div class="back-top-wrap">
+        <a class="back-top" href="#top">↑ 回到頂部目錄</a>
+      </div>
+    </section>
+
+    <!-- ==================== 區塊 4：穿搭、幣別與打包清單 ==================== -->
+    <section class="section" id="prep" aria-labelledby="title-prep">
+      <div class="section-header">
+        <h2 class="section-title" id="title-prep">🎒 穿搭・幣別・打包清單</h2>
+      </div>
+
+      <article class="card">
+        <h3 class="card-title">4 月底德瑞穿搭指南</h3>
+        <div class="prep-subcard">
+          <h4>🌤️ 平地城市（約 8°C～18°C）</h4>
+          <p>春天早晚偏涼、偶有陣雨。建議：長袖上衣＋薄毛衣或針織外套＋防風防水外套＋輕便摺疊傘。</p>
+        </div>
+        <div class="prep-subcard">
+          <h4>❄️ 高山雪地（馬特宏峰 3,130m、少女峰 3,571m，約 -5°C～3°C）</h4>
+          <p>建議<strong>洋蔥式穿搭</strong>：發熱衣＋刷毛或輕羽絨中層＋防風厚外套。必帶：毛帽、圍巾、保暖手套、<strong>太陽眼鏡</strong>（防止雪地反光刺眼）、防滑好走健走鞋。</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3 class="card-title">雙國幣別與刷卡速查</h3>
+        <div class="prep-subcard">
+          <ul>
+            <li><strong>歐元 (EUR)</strong>：德國使用（第 2 天上午、第 6 天下午～第 9 天）。</li>
+            <li><strong>瑞士法郎 (CHF)</strong>：瑞士使用（第 2 天晚上～第 6 天上午，第 4 天午餐也可能發 25 瑞朗）。</li>
+            <li><strong>刷卡小提醒</strong>：建議準備 2 張開通國外刷卡的信用卡，出發前確認好 <strong>4 碼刷卡預借現金密碼 (PIN)</strong>（歐洲部分自助機台會要求輸入）；另備少量零錢供上廁所、買水與支付小費。</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3 class="card-title">行前打包清單（點一下就能打勾）</h3>
+
+        <!-- 打包進度條（僅 JS 啟用時顯示） -->
+        <div class="progress-box js-only" id="checklist-progress-box">
+          <p class="progress-text" id="progress-label">已完成 0 / 20 項</p>
+          <div class="progress-track" aria-hidden="true">
+            <div class="progress-fill" id="progress-fill"></div>
+          </div>
+          <button type="button" class="tool-btn tool-btn-muted" id="btn-reset-checklist">清除所有勾選</button>
+        </div>
+
+        <h4 class="checklist-group-title">證件與金錢</h4>
+        <ul class="checklist">
+          <li><label class="check-item"><input type="checkbox" data-key="doc-passport"><span>護照正本（確認效期還有 6 個月以上）</span></label></li>
+          <li><label class="check-item"><input type="checkbox" data-key="doc-copy"><span>護照影本＋大頭照 2 張（與正本分開放）</span></label></li>
+          <li><label class="check-item"><input type="checkbox" data-key="doc-cash"><span>歐元 (EUR) 現金＋瑞士法郎 (CHF) 現金（含少量零錢）</span></label></li>
+          <li><label class="check-item"><input type="checkbox" data-key="doc-card"><span>信用卡 2 張（已開通海外刷卡）</span></label></li>
+        </ul>
+
+        <h4 class="checklist-group-title is-special">🎒 策馬特 1 日過夜小包（第 3 天專用）</h4>
+        <ul class="checklist">
+          <li><label class="check-item"><input type="checkbox" data-key="zermatt-bag"><span>輕便手提袋或後背包（好拎上火車）</span></label></li>
+          <li><label class="check-item"><input type="checkbox" data-key="zermatt-clothes"><span>1 套換洗衣物與貼身衣物</span></label></li>
+          <li><label class="check-item"><input type="checkbox" data-key="zermatt-toiletries"><span>牙刷、牙膏等個人盥洗用品</span></label></li>
+          <li><label class="check-item"><input type="checkbox" data-key="zermatt-meds"><span>當晚與隔天要吃的隨身藥品</span></label></li>
+        </ul>
+
+        <h4 class="checklist-group-title">高山防寒與衣物</h4>
+        <ul class="checklist">
+          <li><label class="check-item"><input type="checkbox" data-key="cloth-jacket"><span>防風保暖羽絨外套或衝鋒外套</span></label></li>
+          <li><label class="check-item"><input type="checkbox" data-key="cloth-inner"><span>發熱衣與中層保暖衣（毛衣／刷毛）</span></label></li>
+          <li><label class="check-item"><input type="checkbox" data-key="cloth-gear"><span>毛帽、圍巾、保暖手套</span></label></li>
+          <li><label class="check-item"><input type="checkbox" data-key="cloth-sunglasses"><span>太陽眼鏡（高山雪地反光必備）</span></label></li>
+          <li><label class="check-item"><input type="checkbox" data-key="cloth-shoes"><span>防滑好走的健走鞋（加厚襪子）</span></label></li>
+          <li><label class="check-item"><input type="checkbox" data-key="cloth-umbrella"><span>輕便摺疊傘</span></label></li>
+        </ul>
+
+        <h4 class="checklist-group-title">長途搭機與生活小物</h4>
+        <ul class="checklist">
+          <li><label class="check-item"><input type="checkbox" data-key="life-adapter"><span>歐規雙圓孔轉接頭（建議帶細腳歐規或萬國轉接頭，德瑞通用）</span></label></li>
+          <li><label class="check-item"><input type="checkbox" data-key="life-powerbank"><span>行動電源（務必放隨身手提，不可託運）</span></label></li>
+          <li><label class="check-item"><input type="checkbox" data-key="life-pillow"><span>長途頸枕＋眼罩（搭機與拉車好用）</span></label></li>
+          <li><label class="check-item"><input type="checkbox" data-key="life-meds"><span>個人常備藥（暈車藥、腸胃藥、感冒藥、高山不適備藥、慢性病處方藥放隨身）</span></label></li>
+          <li><label class="check-item"><input type="checkbox" data-key="life-thermos"><span>保溫水瓶（高山喝溫水很舒服）</span></label></li>
+          <li><label class="check-item"><input type="checkbox" data-key="life-lotion"><span>護唇膏與保濕乳液（歐洲氣候較乾燥）</span></label></li>
+        </ul>
+      </article>
+
+      <div class="back-top-wrap">
+        <a class="back-top" href="#top">↑ 回到頂部目錄</a>
+      </div>
+    </section>
+
+    <footer class="footer">
+      經典德瑞 10 日（27EU423BRA-T）隨身整理手冊<br>
+      行程、餐食、航班與價格以旅行社最終說明會資料為準；本頁可離線閱讀，無需連網。
+    </footer>
+
+  </main>
+
+  <script>
+    (function () {
+      'use strict';
+
+      // 標記 JS 可用，才顯示漸進增強控制項
+      document.documentElement.classList.add('js-ready');
+
+      // 安全讀寫 localStorage（相容受限瀏覽環境）
+      function safeGet(key) {
+        try { return window.localStorage.getItem(key); } catch (e) { return null; }
+      }
+      function safeSet(key, val) {
+        try { window.localStorage.setItem(key, val); } catch (e) {}
+      }
+
+      // 1. 字體大小微調（相對比例疊加在手機系統字體上）
+      var SCALE_KEY = 'de_ch_2027_font_scale';
+      var fontBtns = document.querySelectorAll('.font-btn');
+      function applyScale(scale) {
+        var valid = ['1', '1.18', '1.35'];
+        var target = valid.indexOf(scale) >= 0 ? scale : '1';
+        document.documentElement.style.setProperty('--font-scale', target);
+        for (var i = 0; i < fontBtns.length; i++) {
+          var btn = fontBtns[i];
+          btn.setAttribute('aria-pressed', btn.getAttribute('data-scale') === target ? 'true' : 'false');
+        }
+        safeSet(SCALE_KEY, target);
+      }
+      var savedScale = safeGet(SCALE_KEY);
+      if (savedScale) applyScale(savedScale);
+      for (var i = 0; i < fontBtns.length; i++) {
+        fontBtns[i].addEventListener('click', function () {
+          applyScale(this.getAttribute('data-scale'));
+        });
+      }
+
+      // 2. 每日行程全部展開 / 全部收合
+      var dayCards = document.querySelectorAll('details.day-card');
+      var expandBtn = document.getElementById('btn-expand-all');
+      var collapseBtn = document.getElementById('btn-collapse-all');
+      if (expandBtn) {
+        expandBtn.addEventListener('click', function () {
+          for (var j = 0; j < dayCards.length; j++) { dayCards[j].open = true; }
+        });
+      }
+      if (collapseBtn) {
+        collapseBtn.addEventListener('click', function () {
+          for (var j = 0; j < dayCards.length; j++) { dayCards[j].open = false; }
+        });
+      }
+
+      // 點擊總覽跳轉時，確保目標當天自動展開
+      var dayLinks = document.querySelectorAll('.quick-day-link');
+      for (var k = 0; k < dayLinks.length; k++) {
+        dayLinks[k].addEventListener('click', function () {
+          var href = this.getAttribute('href');
+          if (href && href.charAt(0) === '#') {
+            var target = document.getElementById(href.slice(1));
+            if (target && target.tagName === 'DETAILS') {
+              target.open = true;
+            }
+          }
+        });
+      }
+
+      // 3. 打包清單記憶與進度條
+      var CHECK_KEY = 'de_ch_2027_checklist';
+      var boxes = document.querySelectorAll('.checklist input[type="checkbox"]');
+      var progressLabel = document.getElementById('progress-label');
+      var progressFill = document.getElementById('progress-fill');
+      var resetBtn = document.getElementById('btn-reset-checklist');
+
+      var savedChecks = {};
+      try {
+        var raw = safeGet(CHECK_KEY);
+        if (raw) savedChecks = JSON.parse(raw) || {};
+      } catch (e) {
+        savedChecks = {};
+      }
+
+      function updateProgress() {
+        var total = boxes.length;
+        var done = 0;
+        for (var m = 0; m < total; m++) {
+          if (boxes[m].checked) done++;
+        }
+        if (progressLabel) {
+          progressLabel.textContent = '已完成 ' + done + ' / ' + total + ' 項' + (done === total && total > 0 ? '（全部準備好囉！）' : '');
+        }
+        if (progressFill) {
+          var pct = total > 0 ? Math.round((done / total) * 100) : 0;
+          progressFill.style.width = pct + '%';
+        }
+      }
+
+      for (var m = 0; m < boxes.length; m++) {
+        var box = boxes[m];
+        var key = box.getAttribute('data-key');
+        if (key && savedChecks[key]) {
+          box.checked = true;
+        }
+        box.addEventListener('change', function () {
+          var k2 = this.getAttribute('data-key');
+          if (k2) {
+            savedChecks[k2] = this.checked;
+            try { safeSet(CHECK_KEY, JSON.stringify(savedChecks)); } catch (e) {}
+          }
+          updateProgress();
+        });
+      }
+
+      if (resetBtn) {
+        resetBtn.addEventListener('click', function () {
+          savedChecks = {};
+          for (var n = 0; n < boxes.length; n++) {
+            boxes[n].checked = false;
+          }
+          try { safeSet(CHECK_KEY, JSON.stringify(savedChecks)); } catch (e) {}
+          updateProgress();
+        });
+      }
+
+      updateProgress();
+    })();
+  </script>
+</body>
+</html>
